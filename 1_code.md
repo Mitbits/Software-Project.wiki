@@ -7,7 +7,7 @@
 ## Retrieving Project Files
 Clone the project files using Git via your native CLI.  
 `git clone https://github.com/Mitbits/Software-Project.git`  
-![Successful clone of the repository](https://gyazo.com/e69f3d3ca169a9d1ab6f7ac972a81329)
+![Successful clone of the repository](https://i.gyazo.com/e69f3d3ca169a9d1ab6f7ac972a81329.png)
 
 
 ## Installing Packages
