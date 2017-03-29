@@ -1,9 +1,9 @@
 # Installation Instructions  
 ## Table of Contents  
-[Prerequesites](#prerequesites)  
-[Retrieving Project Files](#retrieving-project-files)  
-[Installing Packages](#installing-packages)  
-[Running the Application](running-the-application)  
+1. [Prerequesites](#prerequesites)  
+2. [Retrieving Project Files](#retrieving-project-files)  
+3. [Installing Packages](#installing-packages)  
+4. [Running the Application](running-the-application)  
 
 ## [Prerequesites](#prerequesites)
 * [Node.js](https://nodejs.org/en/download/)
