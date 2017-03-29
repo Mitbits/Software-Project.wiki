@@ -32,7 +32,7 @@ Select: _Yes_
 Input: `/node_modules` where to put Semantic UI in the project  
 ![semantic-ui step 4](https://i.gyazo.com/739e435c0aecc65b66ced1891314e437.png)  
   
-### On installation success, Meteor will print a list of packages currently installed.  
+**On installation success, Meteor will print a list of packages currently installed.  **
 
 ## Running the Application  
 Once Meteor is successfully configured, the application can be run via CLI.  
@@ -43,4 +43,6 @@ Run the application
 `meteor`  
   
 On success, Meteor will indicate your application is running at: http://localhost:3000  
-![success](https://i.gyazo.com/c970842a591bbc71a54fe53f9cf7d043.png)
+![success](https://i.gyazo.com/c970842a591bbc71a54fe53f9cf7d043.png)  
+  
+Navigate to http://localhost:3000 in a modern browser that supports JavaScript (_Google Chrome_ is recommended).
