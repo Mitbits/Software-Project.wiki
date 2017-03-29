@@ -23,6 +23,7 @@ During the installation Meteor will prompt you to configure the package `semanti
 Select _Yes, extend my current settings_
 ![semantic-ui step 1](https://i.gyazo.com/1fe3643fc9f2209361c28996ec1d4bc9.png)
 
+Select _Automatic (Use default locations and all components)
 
 
 
