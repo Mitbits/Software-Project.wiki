@@ -2,7 +2,7 @@
 ## Table of Contents  
 [Prerequesites](#prerequesites)  
 [Retrieving Project Files](#retrieving-project-files)  
-[Installing Packages]#(installing-packages)  
+[Installing Packages](#installing-packages)  
 [Running the Application](running-the-application)  
 
 ## [Prerequesites](#prerequesites)
@@ -17,7 +17,7 @@ Clone the project files using Git via your native CLI.
 ![Successful clone of the repository](https://i.gyazo.com/e69f3d3ca169a9d1ab6f7ac972a81329.png)
   
   
-## [Installing Packages]#(installing-packages)  
+## [Installing Packages](#installing-packages)  
 Navigate to the application folder  
 `cd Software-Project/app`  
 
