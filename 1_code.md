@@ -20,10 +20,15 @@ Meteor will automatically download required packages based on the project config
   
 During the installation Meteor will prompt you to configure the package `semantic-ui`. Follow the screenshots below to properly configure the package.  
 
-Select _Yes, extend my current settings_
-![semantic-ui step 1](https://i.gyazo.com/1fe3643fc9f2209361c28996ec1d4bc9.png)
-
-Select _Automatic (Use default locations and all components)
-
-
+Select _Yes, extend my current settings_  
+![semantic-ui step 1](https://i.gyazo.com/1fe3643fc9f2209361c28996ec1d4bc9.png)  
+  
+Select _Automatic (Use default locations and all components)  
+![semantic-ui step 2](https://i.gyazo.com/6432248049f53c09936b311bf898a020.png)  
+  
+Select _Yes_  
+![semantic-ui step 3](https://i.gyazo.com/8a74f5e96a8797f9a9874e43df9b5971.png)  
+  
+Input `/node_modules` where to put Semantic UI in the project  
+![semantic-ui step 4](https://i.gyazo.com/739e435c0aecc65b66ced1891314e437.png)  
 
