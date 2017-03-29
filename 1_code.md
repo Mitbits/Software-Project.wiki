@@ -2,7 +2,7 @@
 ## Table of Contents  
   
 
-## Prerequisites (#prequesites)
+## [Prerequesites](#Prerequesites)
 * [Node.js](https://nodejs.org/en/download/)
 * [Meteor](https://www.meteor.com/install)
 * [Git](https://git-scm.com/downloads)
@@ -14,7 +14,7 @@ Clone the project files using Git via your native CLI.
 ![Successful clone of the repository](https://i.gyazo.com/e69f3d3ca169a9d1ab6f7ac972a81329.png)
   
   
-## Installing Packages
+## [Installing Packages](installing-packages)
 Navigate to the application folder  
 `cd Software-Project/app`  
 
@@ -37,7 +37,7 @@ Input: `/node_modules` where to put Semantic UI in the project
   
 **On installation success, Meteor will print a list of packages currently installed.  **
 
-## Running the Application  
+## [Running the Application](running-the-application)  
 Once Meteor is successfully configured, the application can be run via CLI.  
 Navigate to the application folder  
 `cd Software-Project/app`  
