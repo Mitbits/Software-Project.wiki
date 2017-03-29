@@ -31,4 +31,13 @@ Select: _Yes_
   
 Input: `/node_modules` where to put Semantic UI in the project  
 ![semantic-ui step 4](https://i.gyazo.com/739e435c0aecc65b66ced1891314e437.png)  
+  
+### On installation success, Meteor will print a list of packages currently installed.  
 
+## Running the Application  
+Once Meteor is successfully configured, the application can be run via CLI.  
+Navigate to the application folder  
+`cd Software-Project/app`  
+  
+Run the application  
+`meteor`
