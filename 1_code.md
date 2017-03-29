@@ -12,6 +12,10 @@ Clone the project files using Git via your native CLI.
 
 
 ## Installing Packages
-Meteor will automatically download required packages based on the project configuration.  
-`meteor npm install`
+1. Navigate to the application folder  
+`cd Software-Project/app`  
+2.Meteor will automatically download required packages based on the project configuration.  
+`meteor npm install`  
+
+
 
