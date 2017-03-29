@@ -40,4 +40,7 @@ Navigate to the application folder
 `cd Software-Project/app`  
   
 Run the application  
-`meteor`
+`meteor`  
+  
+On success, Meteor will indicate your application is running at: http://localhost:3000  
+![success](https://i.gyazo.com/c970842a591bbc71a54fe53f9cf7d043.png)
